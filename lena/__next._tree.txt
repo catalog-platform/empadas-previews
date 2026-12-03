@@ -3,4 +3,4 @@
 :HL["/empadas-previews/lena/_next/static/media/bitter_latin_wght_normal-s.p.2sp3zzpzzh33o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/empadas-previews/lena/_next/static/chunks/1yodlnfx73sjv.css","style"]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"Y3YH7BOuJhYpEx74k8ZKU","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"qo2sjQAK_ArQSnp6aBv8q","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

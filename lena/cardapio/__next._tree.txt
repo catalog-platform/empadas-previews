@@ -4,4 +4,4 @@
 :HL["/empadas-previews/lena/_next/static/chunks/1yodlnfx73sjv.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"cardapio","h":64,"c":"$Q2"}]]
-0:{"b":"Y3YH7BOuJhYpEx74k8ZKU","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"qo2sjQAK_ArQSnp6aBv8q","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
